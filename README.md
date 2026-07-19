@@ -1,6 +1,6 @@
 Hello reader, 
 
-This project was done in collaboration with students Thomas Syti and Ferdi Dogu for the Université Libre de Bruxelles (ULB) in the context of the second year course
+This project was done in collaboration with students Thomas Syti and Joel Matin for the Université Libre de Bruxelles (ULB) in the context of the second year course
 INFO-H2001 - Programmation orientée objet - 202122 under the teaching of reknown searcher and professor Hughes Bersini. 
 
 The goal of the project was to make a game with Object Oriented features seen in classes such as interfaces, encapsulation etc on Kotlin using Android Studio. The game we made 
